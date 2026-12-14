@@ -1,4 +1,4 @@
-{"cod_curso": 1,"descricao" : "NIVEL MEDIO"},
+[{"cod_curso": 1,"descricao" : "NIVEL MEDIO"},
 {"cod_curso": 10,"descricao" : "AGRONOMIA"},
 {"cod_curso": 100,"descricao" : "EJA"},
 {"cod_curso": 101,"descricao" : "ESPECIALIZAÇÃO EM GESTÃO DE PROJETOS"},
@@ -530,5 +530,5 @@
 {"cod_curso": 96,"descricao" : "NIVEL FUNDAMENTAL"},
 {"cod_curso": 97,"descricao" : "DOUTORADO EM CIÊNCIAS FARMACEUTICAS"},
 {"cod_curso": 98,"descricao" : "TECNOLOGIA EM LATICINIOS"},
-{"cod_curso": 99,"descricao" : "PRO JOVEM"}
+{"cod_curso": 99,"descricao" : "PRO JOVEM"}]
 
